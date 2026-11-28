@@ -481,6 +481,10 @@ Vous pouvez contribuer en proposant des **améliorations**, en signalant des **p
 
 ---
 
+## 🌐 Plus de contenus
+
+Guides, tests produits et actualités Home Assistant sur ma vitrine : [Forum Domotique – vitrine de XAV59213](https://xav59213.github.io/forumdomotique/)
+
 ## 📜 Licence  
 🔓 Ce projet est sous **licence MIT**. Vous êtes libre de l'utiliser, de le modifier et de le partager.  
 
